@@ -15,3 +15,4 @@ PQL | SQL | Comments
 `0.5` | `0.5`
 `mul(id, -5)` | `id * -5`
 `mul(id, -5) > 5` | `id * 5 > 5`
+`if(like(name, "foo"), -, 1)` | `IF(name LIKE 'foo%', NULL, '1')`
