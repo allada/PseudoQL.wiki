@@ -5,6 +5,7 @@ T_CONSTANT may be placed by them selves, after a comparator or as an argument to
 
 ###Examples
 PQL | SQL | Comments
+--- | --- | ---
 `"hi"` | `'hi'`
 `'hi'` | `'hi'`
 `"'"` | `'\''`
